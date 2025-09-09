@@ -1,0 +1,9 @@
+{
+  "required_fields": [
+    "MRP",
+    "Net Quantity",
+    "Manufacturer",
+    "Customer Care",
+    "Country of Origin"
+  ]
+}
